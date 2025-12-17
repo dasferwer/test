@@ -1,0 +1,27 @@
+# Build outputs
+bin/
+obj/
+**/bin/
+**/obj/
+# NuGet packages
+packages/
+*.nupkg
+*.snupkg
+# Tooling artifacts
+nuget.exe
+DatabaseInfoSuite.zip
+service.log
+# VS/IDE
+.vs/
+*.user
+*.suo
+*.userprefs
+*.csproj.user
+# Mac/OSX
+.DS_Store
+# Rider/JetBrains
+.idea/
+*.iml
+# Logs/temps
+*.tmp
+*.log
